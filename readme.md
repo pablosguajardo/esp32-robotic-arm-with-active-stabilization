@@ -11,6 +11,13 @@ The system controls two servos (Yaw and Pitch) and includes filtering and smooth
 
 ---
 
+## Video:
+[![VIDEO](https://i.ytimg.com/vi/QjObK8HCJo0/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDqGkiACGYDl59ZboJMo2yKgyhpHw&usqp=CCk)](https://www.youtube.com/shorts/QjObK8HCJo0)
+
+
+---
+
+
 # 📌 Hardware Configuration
 
 ## ✅ Communication Protocol
